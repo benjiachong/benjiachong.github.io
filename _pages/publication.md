@@ -1,5 +1,7 @@
 ---
-layout: archive
+layout: hao-subpage
+section: pubs
+heading: "论文与专著"
 title: "Publications"
 permalink: /publications/
 author_profile: true

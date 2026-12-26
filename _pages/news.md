@@ -1,5 +1,7 @@
 ---
-layout: archive
+layout: hao-subpage
+section: news
+heading: "课题组动态"
 title: "News"
 permalink: /news/
 author_profile: true

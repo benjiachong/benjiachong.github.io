@@ -1,5 +1,7 @@
 ---
-layout: archive
+layout: hao-subpage
+section: work
+heading: "工作经历"
 title: "Work Experience"
 permalink: /workExperience/
 author_profile: true
